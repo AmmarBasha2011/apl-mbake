@@ -1,0 +1,20 @@
+{
+  "name": "mbake",
+  "package": "mbake",
+  "version": "1.0.0",
+  "title": "مكتبة mbake — مكتبة mbake للغة APL للغة APL",
+  "description": "مكتبة mbake للغة APL. كلمات عربية للغة APL تلف حزمة mbake.",
+  "entry": "mbake_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mbake"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mbake"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mbake"
+}
